@@ -1,6 +1,25 @@
 .Statistics {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin-top: 20px;
+    margin-top: 24px;
+    padding: 16px 20px;
+    background: #1a2270;
+    border-radius: 16px;
+    margin-top: 16px;
+    font-size: 1.2rem;
+    font-weight: bold;
 }
+
+.Statistics table {
+    width: 100%;
+}
+
+.Statistics td {
+    padding: 8px;
+    border-bottom: 1px solid #515677;
+    text-align: left;
+}
+
+.Statistics td:last-child {
+    text-align: right;
+    font-weight: bold;
+}
+

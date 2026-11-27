@@ -1,9 +1,29 @@
+body{
+  margin: 0;
+  min-height: 100vh;
+  background: #0f1433; 
+  color: whitesmoke;
+}
+
 .App {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 32px 16px;
   text-align: center;
 }
 
+.App select {
+  padding: 8px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  margin-right: 10px;
+  background-color: #1a2270;
+  color: whitesmoke;
+}
+
 h1 {
-  color: #7c77e1;
+  color: #5d59e0;
   font-size: 2.5rem;
   margin-top: 20px;
 }
