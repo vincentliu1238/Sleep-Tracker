@@ -17,7 +17,7 @@ const App = () => {
   };    
 
   const delOne = (setter) => {
-    setter((prev) => ({ ...prev, [day]: Math.max(0, (prev[day] || 0) - 1) })); //Makes the minimum 0 and undos a previious button click
+    setter((prev) => ({ ...prev, [day]: Math.max(0, (prev[day] || 0) - 1) })); //Makes the minimum 0 and undos a previous button click
   };
 
   const incrementGood = () => addOne(setGood);
@@ -36,7 +36,7 @@ const App = () => {
       <h1>Sleep Quality Tracker</h1>  
 
       <h3>How Was Your Sleep Today?</h3>
-      
+
       <select value={day} onChange={(e) => setDay(e.target.value)}>
         {days.map((d) => (
           <option key={d} value={d}>{d}</option>
