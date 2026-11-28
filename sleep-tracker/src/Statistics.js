@@ -3,15 +3,12 @@ import StatisticLine from './StatisticLine';
 import './Statistics.css';
 
 const Statistics = ({ day, good, neutral, bad, totalGood, totalNeutral, totalBad }) => {
+
     if (totalGood + totalNeutral + totalBad === 0) {
-        return (<p>No data collected yet</p>);
+        return (<p>No data collected yet</p>); //No buttons have been clicked
     }
 
     const dayHasData = good + neutral + bad > 0;
-
-    //if(!dayHasData) {
-    //    return <p>No data collected for {day}</p>; 
-    //} doesn't work for some reason
 
     return (
         <div className="Statistics">
